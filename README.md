@@ -41,7 +41,7 @@ $$h(v) = \text{round} \left( \frac{cdf(v) - cdf_{min}}{(M \times N) - cdf_{min}}
 
 ---
 
-## 🛠️ Detalii de Implementare
+##  Detalii de Implementare
 * **Tehnologii**: Java Swing, AWT, ImageIO.
 * **Arhitectură**:
     * `processImage()`: Metodă principală pentru procesarea pixel cu pixel.
@@ -50,7 +50,7 @@ $$h(v) = \text{round} \left( \frac{cdf(v) - cdf_{min}}{(M \times N) - cdf_{min}}
 
 ---
 
-## 📋 Mod de Utilizare
+##  Mod de Utilizare
 1. **Încărcare**: Se folosește butonul "Încarcă Imagine" pentru a importa un fișier.
 2. **Setări**: Se selectează metoda de contrast dorită și se ajustează parametrul $a$ din slider.
 3. **Analiză**: Se observă modificările în graficul LUT și în histogramele generate.
